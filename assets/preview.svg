@@ -1,0 +1,20 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="28" fill="#020617"/>
+  <circle cx="190" cy="120" r="240" fill="#22D3EE" fill-opacity="0.18"/>
+  <circle cx="1030" cy="120" r="220" fill="#F59E0B" fill-opacity="0.14"/>
+  <text x="70" y="110" fill="#22D3EE" font-family="Arial" font-size="24" font-weight="700">LLMOPS RELEASE GUARD</text>
+  <text x="70" y="180" fill="#E5F2FF" font-family="Arial" font-size="58" font-weight="800">AI release gates before prod.</text>
+  <g fill="#07111F" stroke="#233348">
+    <rect x="70" y="260" width="320" height="120" rx="18"/>
+    <rect x="440" y="260" width="320" height="120" rx="18"/>
+    <rect x="810" y="260" width="320" height="120" rx="18"/>
+    <rect x="70" y="430" width="320" height="120" rx="18"/>
+    <rect x="440" y="430" width="320" height="120" rx="18"/>
+    <rect x="810" y="430" width="320" height="120" rx="18"/>
+  </g>
+  <g font-family="Arial" font-size="24" font-weight="700" fill="#E5F2FF">
+    <text x="105" y="325">Healthcheck</text><text x="105" y="495">Rollback</text>
+    <text x="475" y="325">AI budget</text><text x="475" y="495">Token limit</text>
+    <text x="845" y="325">Observability</text><text x="845" y="495">Provider policy</text>
+  </g>
+</svg>

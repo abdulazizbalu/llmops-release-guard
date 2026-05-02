@@ -1,0 +1,10 @@
+{
+  "service": "ai-campaign-orchestrator-api",
+  "healthcheck": { "url": "/health" },
+  "rollback": { "strategy": "blue-green rollback to previous stable image" },
+  "budget": { "monthlyUsd": 250, "maxTokensPerRequest": 8000 },
+  "model": { "provider": "openai", "name": "gpt-4.1-mini" },
+  "observability": { "logs": true, "metrics": true },
+  "env": ["OPENAI_API_KEY", "DATABASE_URL", "REDIS_URL"]
+}
+

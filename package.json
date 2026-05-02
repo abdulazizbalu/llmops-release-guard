@@ -1,0 +1,14 @@
+{
+  "name": "llmops-release-guard",
+  "version": "1.0.0",
+  "private": false,
+  "description": "CI-ready release guard for AI services: health, budget, rollback, observability, and model policy checks.",
+  "scripts": {
+    "check": "node src/cli.js sample/release-plan.json",
+    "test": "node tests/guard.test.js"
+  },
+  "keywords": ["llmops", "devops", "ai", "ci-cd", "release-guard"],
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
+
